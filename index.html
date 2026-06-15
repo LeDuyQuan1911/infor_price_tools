@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AI Store Premium - Nâng Tầm Sáng Tạo</title>
+    <title>Duy Quan Tools</title>
     <link rel="stylesheet" href="style.css" />
     <link
       href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
@@ -15,581 +15,449 @@
     />
   </head>
   <body>
-    <div class="dashboard-wrapper">
-      <aside class="sidebar">
-        <div class="profile-section">
-          <div class="avatar-upload">
-            <input type="file" id="avatar-input" accept="image/*" hidden />
-            <label
-              for="avatar-input"
-              class="avatar-circle"
-              title="Tải ảnh đại diện"
-            >
-              <img
-                id="avatar-preview"
-                class="avatar-image"
-                src="./assets/628385543_1713290756743696_3311742621745106624_n.jpg"
-                alt="Ảnh đại diện"
-              />
-              <span id="avatar-initials" class="avatar-initials">DQ</span>
-            </label>
-          </div>
-          <h2>Duy Quan bán Tools</h2>
-          <!-- <p>Nâng tầm sáng tạo với AI cao cấp.</p> -->
-        </div>
+    <div class="sky-animation" aria-hidden="true">
+      <div class="moving-stars stars-near"></div>
+      <div class="moving-stars stars-far"></div>
+      <span class="meteor meteor-1"></span>
+      <span class="meteor meteor-2"></span>
+      <span class="meteor meteor-3"></span>
+      <span class="meteor meteor-4"></span>
+      <span class="meteor meteor-5"></span>
+      <span class="meteor meteor-6"></span>
+      <span class="meteor meteor-7"></span>
+      <span class="meteor meteor-8"></span>
+    </div>
+    <div class="site-layout">
+      <main class="page">
+      <header class="hero">
+        <label class="avatar" for="avatar-input" title="Đổi ảnh đại diện">
+          <input type="file" id="avatar-input" accept="image/*" hidden />
+          <img
+            id="avatar-preview"
+            src="./assets/628385543_1713290756743696_3311742621745106624_n.jpg"
+            alt="Ảnh đại diện Duy Quan"
+          />
+        </label>
+        <h1>Duy Quan Tools</h1>
+        <p data-i18n="heroSubtitle">Cung cấp công cụ AI, tài khoản premium và hỗ trợ trực tiếp 24/7.</p>
+      </header>
 
-        <div class="sidebar-section">
-          <h3><i class="fas fa-headset"></i> Liên hệ hỗ trợ</h3>
-          <a href="#" class="sidebar-link"
-            ><i class="fas fa-phone-alt"></i> Zalo: 0906.793.975</a
-          >
-          <a href="#" class="sidebar-link"
-            ><i class="fab fa-telegram-plane"></i> Telegram: @callmebillle</a
-          >
-          <a
-            href="https://www.facebook.com/le.duy.quan.385923/"
-            class="sidebar-link"
-            ><i class="fab fa-facebook-f"></i> Facebook: Le Duy Quan</a
-          >
-          <a href="#" class="sidebar-link"
-            ><i class="far fa-clock"></i> Giờ Làm việc: 24/7</a
-          >
-        </div>
-      </aside>
-
-      <main class="main-content">
-        <header class="main-header">
-          <h1>Bảng Giá Dịch Vụ <i class="fas fa-bolt header-accent"></i></h1>
-          <p>Chọn một công cụ bên dưới để xem chi tiết các gói</p>
-        </header>
-
-        <!-- MOBILE: TOOL SELECTOR DROPDOWN -->
-        <div class="tool-selector-mobile">
-          <label for="mobile-tool-select">Chọn công cụ:</label>
-          <select id="mobile-tool-select" onchange="openToolMobile(this.value)">
-            <option value="tab-gemini">✨ Gemini</option>
-            <option value="tab-capcut">🎥 CapCut</option>
-            <option value="tab-chatgpt">🤖 ChatGPT</option>
-            <option value="tab-grok">📰 Grok AI</option>
-            <option value="tab-kling">🎬 Kling AI</option>
-          </select>
-        </div>
-
-        <div class="tool-selector-hex">
-          <div
-            class="hex-wrapper active"
-            onclick="openTool('tab-gemini', this)"
-          >
-            <div class="tool-hex">
-              <div class="hex-content">
-                <i class="fas fa-sparkles"></i>
-                <span>Gemini</span>
-              </div>
-            </div>
-          </div>
-          <div class="hex-wrapper" onclick="openTool('tab-capcut', this)">
-            <div class="tool-hex">
-              <div class="hex-content">
-                <i class="fas fa-video"></i>
-                <span>CapCut</span>
-              </div>
-            </div>
-          </div>
-          <div class="hex-wrapper" onclick="openTool('tab-chatgpt', this)">
-            <div class="tool-hex">
-              <div class="hex-content">
-                <i class="fas fa-robot"></i>
-                <span>ChatGPT</span>
-              </div>
-            </div>
-          </div>
-          <div class="hex-wrapper" onclick="openTool('tab-grok', this)">
-            <div class="tool-hex">
-              <div class="hex-content">
-                <i class="fas fa-newspaper"></i>
-                <span>Grok</span>
-              </div>
-            </div>
-          </div>
-          <div class="hex-wrapper" onclick="openTool('tab-kling', this)">
-            <div class="tool-hex">
-              <div class="hex-content">
-                <i class="fas fa-wave-square"></i>
-                <span>Kling AI</span>
-              </div>
-            </div>
+      <section class="glass-card info-card">
+        <div class="section-title">
+          <span class="title-logo">DQ</span>
+          <div>
+            <h2 data-i18n="personalInfo">Thông tin cá nhân</h2>
+            <p data-i18n="contactSupport">Liên hệ và hỗ trợ</p>
           </div>
         </div>
 
-        <div class="panels-container">
-          <div id="tab-gemini" class="tool-panel active">
-            <div class="panel-layout">
-              <div class="panel-cards">
-                <div class="premium-card">
-                  <div class="title-row">
-                    <div class="icon-box"><i class="fas fa-bolt"></i></div>
-                    <div class="card-title">Gemini Ultra (Veo3)</div>
-                  </div>
-                  <div class="card-desc">25k Token (Tài khoản dùng riêng)</div>
-
-                  <div class="card-action">
-                    <select
-                      class="product-dropdown"
-                      onchange="updatePrice(this)"
-                    >
-                      <option value="80k">Bảo hành 1 ngày - Ngắn hạn</option>
-                      <option value="130k">Bảo hành 3 ngày - Tiết kiệm</option>
-                      <option value="250k">Bảo hành 10 ngày - Trung hạn</option>
-                      <option value="500k">Bảo hành 30 ngày - Dài hạn</option>
-                    </select>
-                    <div class="card-price">
-                      <i class="fas fa-bolt price-icon"></i>
-                      <span class="price-number">80k</span>
-                      <span class="price-currency">VNĐ</span>
-                    </div>
-                    <button class="premium-btn">MUA NGAY</button>
-                  </div>
-                </div>
-
-                <div class="premium-card">
-                  <div class="title-row">
-                    <div class="icon-box"><i class="fas fa-users-cog"></i></div>
-                    <div class="card-title">Gemini Ultra Family</div>
-                  </div>
-                  <div class="card-desc">Add Mail chính chủ (BH 30 ngày)</div>
-
-                  <div class="card-action">
-                    <select
-                      class="product-dropdown"
-                      onchange="updatePrice(this)"
-                    >
-                      <option value="380k">
-                        Gói 6k Token - Dành cho cá nhân
-                      </option>
-                      <!-- <option value="600k">
-                        Gói 45k Token - Siêu tiết kiệm
-                      </option> -->
-                    </select>
-                    <div class="card-price">
-                      <i class="fas fa-bolt price-icon"></i>
-                      <span class="price-number">380k</span>
-                      <span class="price-currency">VNĐ</span>
-                    </div>
-                    <button class="premium-btn">MUA NGAY</button>
-                  </div>
-                </div>
-
-                <div class="premium-card">
-                  <div class="title-row">
-                    <div class="icon-box"><i class="fas fa-microchip"></i></div>
-                    <div class="card-title">Gemini Pro - 1 Năm</div>
-                  </div>
-                  <div class="card-desc">
-                    Gói 12 tháng tối ưu chi phí cơ bản.
-                  </div>
-
-                  <div class="card-action">
-                    <select
-                      class="product-dropdown"
-                      onchange="updatePrice(this)"
-                    >
-                      <option value="149k">Mail chính chủ</option>
-                      <option value="159k">Mail cấp</option>
-                    </select>
-                    <!-- <div class="warn-box">⚠ Không bảo hành</div> -->
-                    <div class="card-price">
-                      <i class="fas fa-bolt price-icon"></i>
-                      <span class="price-number">149k</span>
-                      <span class="price-currency">VNĐ</span>
-                    </div>
-                    <button class="premium-btn">MUA NGAY</button>
-                  </div>
-                </div>
-              </div>
-              <div class="panel-notes">
-                <div class="note-box">
-                  <h4><i class="fas fa-bullhorn"></i> Lưu ý / Ghi chú</h4>
-                  <div class="note-content">
-                    <p>
-                      Do tình hình tài khoản dùng riêng hay bị quét, shop cung
-                      cấp các mốc bảo hành (1-30 ngày) cho gói Gemini Ultra
-                      (Veo3). 1 đổi 1 nhanh chóng.
-                    </p>
-                    <!-- <p class="premium-tip">
-                      Khuyên dùng gói Family (Add Mail) để ổn định tuyệt đối.
-                    </p> -->
-                    <div class="highlight">
-                      <i class="fas fa-magic"></i> Mẹo: Gemini Ultra có chế độ
-                      tạo ảnh/video không tốn token!
-                    </div>
-                    <div class="highlight">
-                      <i class="fas fa-magic"></i> Token: khi server quá nhiều
-                      người sử dụng thì hệ thống sẽ ưu tiên tạo video cho người
-                      dùng token
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <span class="sparkles" aria-hidden="true"></span>
+            <span class="round-icon author"><i class="fas fa-user"></i></span>
+            <span class="item-copy"><small>TÁC GIẢ</small><strong>Lê Duy Quan</strong></span>
           </div>
 
-          <div id="tab-capcut" class="tool-panel">
-            <div class="panel-layout">
-              <div class="panel-cards">
-                <div class="premium-card">
-                  <div class="title-row">
-                    <div class="icon-box"><i class="fas fa-film"></i></div>
-                    <div class="card-title">Gói 35 ngày</div>
-                  </div>
-                  <div class="card-desc">
-                    Trải nghiệm tính năng Pro ngắn hạn.
-                  </div>
-                  <div class="card-action">
-                    <div class="card-price">
-                      <span class="price-number">50k</span>
-                      <span class="price-currency">VNĐ</span>
-                    </div>
-                    <button class="premium-btn">MUA NGAY</button>
-                  </div>
-                </div>
-                <div class="premium-card">
-                  <div class="title-row">
-                    <div class="icon-box"><i class="fas fa-star"></i></div>
-                    <div class="card-title">Gói 6 tháng</div>
-                  </div>
-                  <div class="card-desc">Lựa chọn phổ biến nhất hiện nay.</div>
-                  <div class="card-action">
-                    <div class="card-price">
-                      <span class="price-number">230k</span>
-                      <span class="price-currency">VNĐ</span>
-                    </div>
-                    <button class="premium-btn">MUA NGAY</button>
-                  </div>
-                </div>
-                <div class="premium-card">
-                  <div class="title-row">
-                    <div class="icon-box"><i class="fas fa-crown"></i></div>
-                    <div class="card-title">Gói 12 tháng</div>
-                  </div>
-                  <div class="card-desc">
-                    Sử dụng dài hạn, tiết kiệm chi phí.
-                  </div>
-                  <div class="card-action">
-                    <div class="card-price">
-                      <span class="price-number">350k</span>
-                      <span class="price-currency">VNĐ</span>
-                    </div>
-                    <button class="premium-btn">MUA NGAY</button>
-                  </div>
-                </div>
-              </div>
-              <div class="panel-notes">
-                <div class="note-box warn-note">
-                  <h4><i class="fas fa-exclamation-triangle"></i> Cảnh báo</h4>
-                  <div class="note-content">
-                    <p class="text-warn">
-                      Các gói CapCut Pro hiện tại <strong>KHÔNG</strong> áp dụng
-                      chính sách bảo hành.
-                    </p>
-                    <p>Quý khách vui lòng cân nhắc kỹ trước khi mua.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <a class="contact-item" href="https://www.facebook.com/le.duy.quan.385923/" target="_blank" rel="noopener">
+            <span class="sparkles" aria-hidden="true"></span>
+            <span class="round-icon facebook"><i class="fab fa-facebook-f"></i></span>
+            <span class="item-copy"><small>FACEBOOK</small><strong>Facebook cá nhân</strong></span>
+            <i class="fas fa-arrow-up-right-from-square arrow"></i>
+          </a>
+
+          <a class="contact-item" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener">
+            <span class="sparkles" aria-hidden="true"></span>
+            <span class="round-icon telegram"><i class="fab fa-telegram-plane"></i></span>
+            <span class="item-copy"><small>BOT TELE MUA HÀNG</small><strong>@DuyQuan_bot</strong></span>
+            <i class="fas fa-arrow-up-right-from-square arrow"></i>
+          </a>
+
+          <a class="contact-item" href="https://t.me/+lYKrisWTLk0zZGM1" target="_blank" rel="noopener">
+            <span class="sparkles" aria-hidden="true"></span>
+            <span class="round-icon support"><i class="fas fa-users"></i></span>
+            <span class="item-copy"><small>GROUP TELE SUPPORT</small><strong>@callmebillle</strong></span>
+            <i class="fas fa-arrow-up-right-from-square arrow"></i>
+          </a>
+
+          <button class="contact-item qr-trigger" type="button" data-qr="./assets/qr/zalo-personal.png" data-title="Zalo cá nhân" data-link="https://zalo.me/0906793975">
+            <span class="sparkles" aria-hidden="true"></span>
+            <span class="round-icon zalo"><i class="fas fa-phone"></i></span>
+            <span class="item-copy"><small>ZALO CÁ NHÂN</small><strong>0906793975</strong></span>
+            <span class="qr-label">QR</span>
+          </button>
+
+          <button class="contact-item qr-trigger" type="button" data-qr="./assets/qr/zalo-group.jpg" data-title="Group Zalo VEO3 / Gemini Ultra" data-link="https://zalo.me/g/mxegyi354">
+            <span class="sparkles" aria-hidden="true"></span>
+            <span class="round-icon group">Z</span>
+            <span class="item-copy"><small>GROUP ZALO SUPPORT</small><strong>VEO3 / GEMINI ULTRA</strong></span>
+            <span class="qr-label">QR</span>
+          </button>
+        </div>
+
+        <div class="support-box">
+          <div class="support-message">
+            <strong>HỖ TRỢ PHÁT TRIỂN</strong>
+            <p>Nếu sản phẩm hữu ích, sự hỗ trợ của bạn sẽ giúp duy trì và phát triển sản phẩm.</p>
+          </div>
+          <button class="payment-box qr-trigger" type="button" data-qr="./assets/qr/mb-bank-qr.png" data-title="QR ngân hàng MB Bank">
+            <small>MB BANK</small><strong>0906793975</strong><span>Xem QR</span>
+          </button>
+          <button class="payment-box copy-binance" type="button" data-copy="510117485">
+            <small>BINANCE ID</small><strong>510117485</strong><span>Sao chép ID</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="glass-card tools-card">
+        <h2 data-i18n="myTools">Extensions &amp; công cụ của tôi</h2>
+        <div class="tool-list">
+          <div class="tool-item" id="product-veo">
+            <span class="sparkles" aria-hidden="true"></span>
+            <span class="tool-icon image-icon">
+              <img src="./assets/veo.webp" alt="Veo3" />
+            </span>
+            <span class="tool-copy">
+              <strong>Veo3 Video AI</strong>
+              <small>Công cụ sáng tạo video AI</small>
+            </span>
+            <i class="fas fa-arrow-up-right-from-square arrow"></i>
           </div>
 
-          <div id="tab-chatgpt" class="tool-panel">
-            <div class="panel-layout">
-              <div class="panel-cards">
-                <div class="premium-card">
-                  <div class="title-row">
-                    <div class="icon-box"><i class="fas fa-robot"></i></div>
-                    <div class="card-title">ChatGPT Plus</div>
-                  </div>
-                  <div class="card-desc">
-                    Sức mạnh GPT-4 thông minh từ OpenAI.
-                  </div>
-                  <div class="card-action">
-                    <div class="warn-box warn-box-info">🛡️ Bảo hành 7 ngày</div>
-                    <div class="card-price">
-                      <span class="price-number">50k</span>
-                      <span class="price-currency">VNĐ</span>
-                    </div>
-                    <button class="premium-btn">MUA NGAY</button>
-                  </div>
-                </div>
-              </div>
-              <div class="panel-notes">
-                <div class="note-box">
-                  <h4><i class="fas fa-info-circle"></i> Thông tin ChatGPT</h4>
-                  <div class="note-content">
-                    <p>
-                      Tài khoản dùng ổn định, truy cập mọi tính năng mới nhất từ
-                      OpenAI bao gồm GPT-4o, DALL-E 3.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div class="tool-item" id="product-facebook">
+            <span class="sparkles" aria-hidden="true"></span>
+            <span class="tool-icon image-icon">
+              <img src="./assets/facebook-tools.png" alt="Facebook Tools" />
+            </span>
+            <span class="tool-copy">
+              <strong>Facebook Tools</strong>
+              <small>Công cụ quản lý Facebook</small>
+            </span>
+            <i class="fas fa-arrow-up-right-from-square arrow"></i>
           </div>
 
-          <div id="tab-grok" class="tool-panel">
-            <div class="panel-layout">
-              <div class="panel-cards">
-                <div class="premium-card">
-                  <div class="title-row">
-                    <div class="icon-box"><i class="fas fa-newspaper"></i></div>
-                    <div class="card-title">Grok AI - 7 ngày</div>
-                  </div>
-                  <div class="card-desc">
-                    Truy cập dữ liệu thời gian thực từ X (Twitter).
-                  </div>
-                  <div class="card-action">
-                    <div class="warn-box warn-box-info">🛡️ Bảo hành 3 ngày</div>
-                    <div class="card-price">
-                      <span class="price-number">50k</span>
-                      <span class="price-currency">VNĐ</span>
-                    </div>
-                    <button class="premium-btn">MUA NGAY</button>
-                  </div>
-                </div>
-                <div class="premium-card">
-                  <div class="title-row">
-                    <div class="icon-box"><i class="fas fa-newspaper"></i></div>
-                    <div class="card-title">Grok AI - 1 tháng</div>
-                  </div>
-                  <div class="card-desc">
-                    Truy cập dữ liệu thời gian thực từ X (Twitter).
-                  </div>
-                  <div class="card-action">
-                    <div class="warn-box warn-box-info">
-                      🛡️ Bảo hành 20 ngày
-                    </div>
-                    <div class="card-price">
-                      <span class="price-number">200k</span>
-                      <span class="price-currency">VNĐ</span>
-                    </div>
-                    <button class="premium-btn">MUA NGAY</button>
-                  </div>
-                </div>
-              </div>
-              <div class="panel-notes">
-                <div class="note-box">
-                  <h4><i class="fas fa-info-circle"></i> Thông tin Grok</h4>
-                  <div class="note-content">
-                    <p>
-                      Tài khoản tích hợp Premium trên X, tiếp cận lượng thông
-                      tin realtime nhanh nhất.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div class="tool-item" id="product-chatgpt">
+            <span class="sparkles" aria-hidden="true"></span>
+            <span class="tool-icon image-icon">
+              <img src="./assets/chatgpt.png" alt="ChatGPT" />
+            </span>
+            <span class="tool-copy">
+              <strong>ChatGPT Plus</strong>
+              <small>Trợ lý AI thông minh</small>
+            </span>
+            <i class="fas fa-arrow-up-right-from-square arrow"></i>
           </div>
 
-          <div id="tab-kling" class="tool-panel">
-            <div class="panel-layout">
-              <div class="panel-cards">
-                <div class="premium-card">
-                  <div class="title-row">
-                    <div class="icon-box">
-                      <i class="fas fa-play-circle"></i>
-                    </div>
-                    <div class="card-title">Kling AI (1k Credit)</div>
-                  </div>
-                  <div class="card-desc">
-                    Tạo video AI mượt mà, tài khoản chuẩn.
-                  </div>
-                  <div class="card-action">
-                    <div class="card-price">
-                      <span class="price-number">160k</span>
-                      <span class="price-currency">VNĐ</span>
-                    </div>
-                    <button class="premium-btn">MUA NGAY</button>
-                  </div>
-                </div>
-                <div class="premium-card">
-                  <div class="title-row">
-                    <div class="icon-box">
-                      <i class="fas fa-layer-group"></i>
-                    </div>
-                    <div class="card-title">Kling AI (1.5k Credit)</div>
-                  </div>
-                  <div class="card-desc">
-                    Nhiều Credit hơn, thoải mái sáng tạo.
-                  </div>
-                  <div class="card-action">
-                    <div class="card-price">
-                      <span class="price-number">180k</span>
-                      <span class="price-currency">VNĐ</span>
-                    </div>
-                    <button class="premium-btn">MUA NGAY</button>
-                  </div>
-                </div>
-              </div>
-              <div class="panel-notes">
-                <div class="note-box">
-                  <h4><i class="fas fa-info-circle"></i> Thông tin Kling AI</h4>
-                  <div class="note-content">
-                    <p>
-                      Credit có sẵn trong tài khoản, hỗ trợ render video AI
-                      nhanh chóng với chất lượng cao.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div class="tool-item" id="product-grok">
+            <span class="sparkles" aria-hidden="true"></span>
+            <span class="tool-icon grok"><i class="fas fa-newspaper"></i></span>
+            <span class="tool-copy">
+              <strong>Grok AI</strong>
+              <small>AI cập nhật thông tin nhanh chóng</small>
+            </span>
+            <i class="fas fa-arrow-up-right-from-square arrow"></i>
+          </div>
+
+          <div class="tool-item" id="product-kling">
+            <span class="sparkles" aria-hidden="true"></span>
+            <span class="tool-icon kling"><i class="fas fa-play"></i></span>
+            <span class="tool-copy">
+              <strong>Kling AI Video</strong>
+              <small>Công cụ sáng tạo video AI</small>
+            </span>
+            <i class="fas fa-arrow-up-right-from-square arrow"></i>
           </div>
         </div>
+      </section>
       </main>
+
+      <nav class="product-nav" aria-label="Sản phẩm đang bán">
+        <span class="product-nav-title" data-i18n="productsTitle">SẢN PHẨM ĐANG BÁN</span>
+        <div class="product-nav-list">
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/adobe.png" alt="" />Adobe</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/antigravity.png" alt="" />Antigravity</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/canva.png" alt="" />Canva</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/capcut.png" alt="" />CapCut</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/chatgpt.png" alt="" />ChatGPT</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/claude.svg" alt="" />Claude</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/cursor.png" alt="" />Cursor</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/express.png" alt="" />Express</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/freepik.svg" alt="" />Freepik</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/gmail.png" alt="" />Gmail</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/google.svg" alt="" />Google</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/google-one.png" alt="" />Google One</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/grok.svg" alt="" />Grok</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/heygen.png" alt="" />HeyGen</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/higgsfield.png" alt="" />Higgsfield</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/kling.png" alt="" />Kling</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/netflix.svg" alt="" />Netflix</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/suno.png" alt="" />Suno</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/surfshark.svg" alt="" />SurfShark</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/telegram.svg" alt="" />Telegram</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/tiktok.svg" alt="" />TikTok</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/youtube.svg" alt="" />YouTube</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><i class="fas fa-ellipsis"></i>Khác</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="contact-fab">
+      <div class="contact-fab-menu" id="contact-fab-menu">
+        <a href="https://t.me/callmebillle" target="_blank" rel="noopener" aria-label="Telegram cá nhân" title="Telegram cá nhân">
+          <i class="fab fa-telegram-plane"></i>
+        </a>
+        <a href="https://zalo.me/0906793975" target="_blank" rel="noopener" aria-label="Zalo cá nhân" title="Zalo cá nhân">
+          <span>Z</span>
+        </a>
+        <a href="https://www.facebook.com/le.duy.quan.385923/" target="_blank" rel="noopener" aria-label="Facebook cá nhân" title="Facebook cá nhân">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+      </div>
+      <button class="info-button" id="contact-fab-toggle" type="button" aria-label="Mở liên hệ" aria-expanded="false">
+        <i class="fas fa-message"></i>
+      </button>
+    </div>
+
+    <div class="language-dropdown" id="language-dropdown">
+      <button class="language-button" id="language-toggle" type="button" aria-label="Đổi ngôn ngữ" aria-expanded="false">
+        EN <i class="fas fa-chevron-down"></i>
+      </button>
+      <div class="language-menu" role="menu" aria-label="Chọn ngôn ngữ">
+        <button type="button" data-language="vi" role="menuitem">Tiếng Việt</button>
+        <button type="button" data-language="en" role="menuitem">English</button>
+      </div>
+    </div>
+
+    <div class="qr-modal" id="qr-modal" hidden>
+      <div class="qr-modal-backdrop" data-close-modal></div>
+      <section class="qr-dialog" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title">
+        <button class="qr-close" type="button" data-close-modal aria-label="Đóng">
+          <i class="fas fa-xmark"></i>
+        </button>
+        <h2 id="qr-modal-title">Mã QR</h2>
+        <div class="qr-image-wrap">
+          <img id="qr-modal-image" src="" alt="" />
+        </div>
+        <a id="qr-modal-link" href="#" target="_blank" rel="noopener">
+          Mở liên kết <i class="fas fa-arrow-up-right-from-square"></i>
+        </a>
+      </section>
     </div>
 
     <script>
-      function openTool(panelId, clickedWrapper) {
-        document.querySelectorAll(".tool-panel").forEach((panel) => {
-          panel.classList.remove("active");
-        });
-        document.querySelectorAll(".hex-wrapper").forEach((wrapper) => {
-          wrapper.classList.remove("active");
-        });
-        document.getElementById(panelId).classList.add("active");
-        clickedWrapper.classList.add("active");
-        // Sync mobile dropdown
-        document.getElementById("mobile-tool-select").value = panelId;
-      }
+      const avatarInput = document.getElementById("avatar-input");
+      const avatarPreview = document.getElementById("avatar-preview");
+      const storageKey = "profileAvatar";
+      const savedAvatar = localStorage.getItem(storageKey);
 
-      function openToolMobile(panelId) {
-        document.querySelectorAll(".tool-panel").forEach((panel) => {
-          panel.classList.remove("active");
+      if (savedAvatar) avatarPreview.src = savedAvatar;
+
+      avatarInput.addEventListener("change", (event) => {
+        const file = event.target.files && event.target.files[0];
+        if (!file) return;
+
+        const reader = new FileReader();
+        reader.addEventListener("load", () => {
+          if (typeof reader.result !== "string") return;
+          avatarPreview.src = reader.result;
+          localStorage.setItem(storageKey, reader.result);
         });
-        document.querySelectorAll(".hex-wrapper").forEach((wrapper) => {
-          wrapper.classList.remove("active");
+        reader.readAsDataURL(file);
+      });
+
+      const qrModal = document.getElementById("qr-modal");
+      const qrModalTitle = document.getElementById("qr-modal-title");
+      const qrModalImage = document.getElementById("qr-modal-image");
+      const qrModalLink = document.getElementById("qr-modal-link");
+
+      const closeQrModal = () => {
+        qrModal.hidden = true;
+        document.body.classList.remove("modal-open");
+      };
+
+      document.querySelectorAll(".qr-trigger").forEach((trigger) => {
+        trigger.addEventListener("click", () => {
+          const title = trigger.dataset.title || "Mã QR";
+          const link = trigger.dataset.link || "";
+          qrModalTitle.textContent = title;
+          qrModalImage.src = trigger.dataset.qr || "";
+          qrModalImage.alt = title;
+          qrModalLink.href = link || "#";
+          qrModalLink.hidden = !link;
+          qrModal.hidden = false;
+          document.body.classList.add("modal-open");
         });
-        document.getElementById(panelId).classList.add("active");
-        // Find and activate the corresponding hex-wrapper if on desktop view
-        const hexWrappers = document.querySelectorAll(".hex-wrapper");
-        hexWrappers.forEach((wrapper, index) => {
-          const tabId = [
-            "tab-gemini",
-            "tab-capcut",
-            "tab-chatgpt",
-            "tab-grok",
-            "tab-kling",
-          ][index];
-          if (tabId === panelId) {
-            wrapper.classList.add("active");
+      });
+
+      document.querySelectorAll("[data-close-modal]").forEach((button) => {
+        button.addEventListener("click", closeQrModal);
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && !qrModal.hidden) closeQrModal();
+      });
+
+      const copyText = async (text) => {
+        if (navigator.clipboard?.writeText) {
+          try {
+            await navigator.clipboard.writeText(text);
+            return true;
+          } catch {
+            // Continue with the selection-based fallback below.
           }
+        }
+
+        const input = document.createElement("input");
+        input.value = text;
+        input.setAttribute("readonly", "");
+        input.style.position = "fixed";
+        input.style.left = "-9999px";
+        input.style.top = "0";
+        document.body.appendChild(input);
+        input.focus();
+        input.select();
+        input.setSelectionRange(0, input.value.length);
+        const copied = document.execCommand("copy");
+        input.remove();
+        return copied;
+      };
+
+      document.querySelector(".copy-binance").addEventListener("click", async (event) => {
+        const button = event.currentTarget;
+        const label = button.querySelector("span");
+        const copied = await copyText(button.dataset.copy);
+        if (copied) {
+          label.textContent = "Đã sao chép";
+        } else {
+          label.textContent = `ID: ${button.dataset.copy}`;
+        }
+        window.setTimeout(() => {
+          label.textContent = "Sao chép ID";
+        }, 1600);
+      });
+
+      const contactFab = document.querySelector(".contact-fab");
+      const contactFabToggle = document.getElementById("contact-fab-toggle");
+
+      contactFabToggle.addEventListener("click", () => {
+        const isOpen = contactFab.classList.toggle("is-open");
+        contactFabToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      document.addEventListener("click", (event) => {
+        if (!contactFab.contains(event.target)) {
+          contactFab.classList.remove("is-open");
+          contactFabToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+
+      const translations = {
+        vi: {
+          heroSubtitle: "Cung cấp công cụ AI, tài khoản premium và hỗ trợ trực tiếp 24/7.",
+          personalInfo: "Thông tin cá nhân",
+          contactSupport: "Liên hệ và hỗ trợ",
+          myTools: "Extensions & công cụ của tôi",
+          productsTitle: "SẢN PHẨM ĐANG BÁN",
+        },
+        en: {
+          heroSubtitle: "AI tools, premium accounts and direct support available 24/7.",
+          personalInfo: "Personal information",
+          contactSupport: "Contact and support",
+          myTools: "My extensions & tools",
+          productsTitle: "PRODUCTS FOR SALE",
+        },
+      };
+
+      const languageDropdown = document.getElementById("language-dropdown");
+      const languageToggle = document.getElementById("language-toggle");
+      let currentLanguage = localStorage.getItem("siteLanguage") || "vi";
+
+      const applyLanguage = (language) => {
+        document.documentElement.lang = language;
+        document.querySelectorAll("[data-i18n]").forEach((element) => {
+          const text = translations[language][element.dataset.i18n];
+          if (text) element.textContent = text;
         });
-      }
-
-      function updatePrice(selectElement) {
-        const newPrice = selectElement.value;
-        const card = selectElement.closest(".premium-card");
-        // Cập nhật giá trị vào class .price-number
-        card.querySelector(".price-number").innerText = newPrice;
-      }
-
-      function bindAvatarUpload() {
-        const avatarInput = document.getElementById("avatar-input");
-        const avatarPreview = document.getElementById("avatar-preview");
-        const avatarInitials = document.getElementById("avatar-initials");
-        const storageKey = "profileAvatar";
-
-        if (!avatarInput || !avatarPreview || !avatarInitials) return;
-
-        const showAvatar = (src) => {
-          if (src) {
-            avatarPreview.src = src;
-            avatarPreview.classList.add("active");
-            avatarInitials.style.display = "none";
-          } else {
-            avatarPreview.classList.remove("active");
-            avatarInitials.style.display = "inline";
-          }
-        };
-
-        const initialAvatar = (avatarPreview.getAttribute("src") || "").trim();
-        const savedAvatar = localStorage.getItem(storageKey);
-        showAvatar(savedAvatar || initialAvatar);
-
-        avatarInput.addEventListener("change", (event) => {
-          const file = event.target.files && event.target.files[0];
-          if (!file) return;
-
-          const reader = new FileReader();
-          reader.onload = () => {
-            const result =
-              typeof reader.result === "string" ? reader.result : "";
-            showAvatar(result);
-            localStorage.setItem(storageKey, result);
-          };
-          reader.readAsDataURL(file);
+        languageToggle.innerHTML = `${language === "vi" ? "VI" : "EN"} <i class="fas fa-chevron-down"></i>`;
+        document.querySelectorAll("[data-language]").forEach((button) => {
+          button.classList.toggle("active", button.dataset.language === language);
         });
-      }
+        currentLanguage = language;
+        localStorage.setItem("siteLanguage", language);
+      };
 
-      function bindNotesHoverPosition() {
-        const desktopQuery = window.matchMedia("(min-width: 1200px)");
+      languageToggle.addEventListener("click", () => {
+        const isOpen = languageDropdown.classList.toggle("is-open");
+        languageToggle.setAttribute("aria-expanded", String(isOpen));
+      });
 
-        document.querySelectorAll(".panel-layout").forEach((layout) => {
-          const cards = layout.querySelectorAll(".premium-card");
-          const notes = layout.querySelector(".panel-notes");
+      document.querySelectorAll("[data-language]").forEach((button) => {
+        button.addEventListener("click", () => {
+          applyLanguage(button.dataset.language);
+          languageDropdown.classList.remove("is-open");
+          languageToggle.setAttribute("aria-expanded", "false");
+        });
+      });
 
-          if (!notes || cards.length === 0) return;
+      document.addEventListener("click", (event) => {
+        if (!languageDropdown.contains(event.target)) {
+          languageDropdown.classList.remove("is-open");
+          languageToggle.setAttribute("aria-expanded", "false");
+        }
+      });
 
-          const hideNotes = () => {
-            layout.classList.remove("note-hover-active");
-          };
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          languageDropdown.classList.remove("is-open");
+          languageToggle.setAttribute("aria-expanded", "false");
+        }
+      });
 
-          cards.forEach((card) => {
-            card.addEventListener("mouseenter", () => {
-              if (!desktopQuery.matches) return;
+      applyLanguage(currentLanguage);
 
-              const layoutRect = layout.getBoundingClientRect();
-              const cardRect = card.getBoundingClientRect();
-              const noteWidth = notes.offsetWidth || 320;
-              const gap = 12;
+      const canUsePointerEffects = window.matchMedia(
+        "(pointer: fine) and (prefers-reduced-motion: no-preference)",
+      ).matches;
 
-              let noteLeft = cardRect.right - layoutRect.left + gap;
-              if (noteLeft + noteWidth > layoutRect.width) {
-                noteLeft = cardRect.left - layoutRect.left - noteWidth - gap;
-              }
+      if (canUsePointerEffects) {
+        const cursorGlow = document.createElement("div");
+        cursorGlow.className = "cursor-glow";
+        document.body.appendChild(cursorGlow);
 
-              const maxLeft = Math.max(layoutRect.width - noteWidth, 0);
-              noteLeft = Math.max(0, Math.min(noteLeft, maxLeft));
+        let lastSparkleAt = 0;
+        let sparkleIndex = 0;
 
-              const noteTop = cardRect.top - layoutRect.top;
+        document.addEventListener("pointermove", (event) => {
+          cursorGlow.style.transform = `translate3d(${event.clientX}px, ${event.clientY}px, 0)`;
 
-              layout.style.setProperty("--note-left", `${noteLeft}px`);
-              layout.style.setProperty("--note-top", `${noteTop}px`);
-              layout.classList.add("note-hover-active");
-            });
+          const now = performance.now();
+          if (now - lastSparkleAt < 28) return;
+          lastSparkleAt = now;
 
-            card.addEventListener("mouseleave", () => {
-              requestAnimationFrame(() => {
-                const stillHoveringCard = layout.querySelector(
-                  ".premium-card:hover",
-                );
-                const hoveringNotes = notes.matches(":hover");
-                if (!stillHoveringCard && !hoveringNotes) {
-                  hideNotes();
-                }
-              });
-            });
+          const sparkle = document.createElement("span");
+          const angle = sparkleIndex * 2.399;
+          const distance = 4 + (sparkleIndex % 4) * 2;
+          sparkleIndex += 1;
+
+          sparkle.className = "cursor-spark";
+          sparkle.style.left = `${event.clientX + Math.cos(angle) * distance}px`;
+          sparkle.style.top = `${event.clientY + Math.sin(angle) * distance}px`;
+          sparkle.style.setProperty("--spark-x", `${Math.cos(angle) * -18}px`);
+          sparkle.style.setProperty("--spark-y", `${18 + (sparkleIndex % 3) * 7}px`);
+          sparkle.style.setProperty("--spark-size", `${2 + (sparkleIndex % 3)}px`);
+          document.body.appendChild(sparkle);
+          sparkle.addEventListener("animationend", () => sparkle.remove(), {
+            once: true,
           });
+        });
 
-          notes.addEventListener("mouseleave", () => {
-            const stillHoveringCard = layout.querySelector(
-              ".premium-card:hover",
-            );
-            if (!stillHoveringCard) {
-              hideNotes();
-            }
-          });
+        document.addEventListener("pointerleave", () => {
+          cursorGlow.classList.add("is-hidden");
+        });
+
+        document.addEventListener("pointerenter", () => {
+          cursorGlow.classList.remove("is-hidden");
         });
       }
-
-      bindNotesHoverPosition();
-      bindAvatarUpload();
     </script>
   </body>
 </html>
