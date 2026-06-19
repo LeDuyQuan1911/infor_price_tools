@@ -27,15 +27,6 @@ body {
   background-attachment: fixed;
 }
 
-@media (pointer: fine) {
-  body,
-  a,
-  button,
-  label {
-    cursor: none;
-  }
-}
-
 body::before {
   content: "";
   position: fixed;
@@ -49,7 +40,7 @@ body::before {
     radial-gradient(circle, rgba(255, 255, 255, 0.7) 0 0.7px, transparent 1.2px);
   background-position: 18px 31px, 83px 11px, 3px 60px;
   background-size: 137px 137px, 213px 213px, 81px 81px;
-  animation: stars-drift 42s linear infinite;
+  animation: none;
 }
 
 a {
@@ -226,7 +217,8 @@ button {
     #42c9ff 312deg,
     transparent 338deg
   );
-  animation: large-border-orbit 8s linear infinite;
+  opacity: 0.72;
+  animation: none;
 }
 
 .glass-card::after {
@@ -248,7 +240,7 @@ button {
 }
 
 .tools-card::before {
-  animation-delay: -4s;
+  opacity: 0.58;
 }
 
 .section-title {
@@ -337,34 +329,6 @@ a.contact-item:hover,
   border-color: rgba(255, 214, 0, 0.76);
   background: rgba(255, 214, 0, 0.045);
   transform: translateY(-2px);
-}
-
-.sparkles {
-  position: absolute;
-  z-index: 0;
-  inset: 2px;
-  overflow: hidden;
-  pointer-events: none;
-  border-radius: inherit;
-  opacity: 0.8;
-  background-image:
-    radial-gradient(circle, rgba(255, 255, 255, 0.9) 0 1px, transparent 1.6px),
-    radial-gradient(circle, rgba(255, 214, 0, 0.7) 0 0.8px, transparent 1.4px),
-    radial-gradient(circle, rgba(89, 201, 255, 0.75) 0 0.8px, transparent 1.4px);
-  background-position: 12px 10px, 55px 32px, 91px 18px;
-  background-size: 83px 57px, 121px 71px, 157px 91px;
-  animation: sparkle-drift 8s linear infinite, sparkle-pulse 2.7s ease-in-out infinite;
-}
-
-.contact-item > :not(.sparkles),
-.tool-item > :not(.sparkles) {
-  position: relative;
-  z-index: 1;
-}
-
-.contact-item:nth-child(3n) .sparkles,
-.tool-item:nth-child(3n) .sparkles {
-  animation-delay: -3s, -1.2s;
 }
 
 .round-icon,
@@ -595,7 +559,7 @@ a.contact-item:hover,
     radial-gradient(circle, rgba(76, 206, 255, 0.9) 0 1px, transparent 1.7px);
   background-position: 15px 28px, 87px 67px;
   background-size: 118px 118px, 173px 173px;
-  animation: star-layer-near 58s linear infinite;
+  animation: star-layer-near 120s linear infinite;
 }
 
 .stars-far {
@@ -606,7 +570,7 @@ a.contact-item:hover,
     transparent 1.3px
   );
   background-size: 59px 59px;
-  animation: star-layer-far 85s linear infinite;
+  animation: none;
 }
 
 .meteor {
@@ -618,12 +582,12 @@ a.contact-item:hover,
   opacity: 0;
   border-radius: 999px;
   background: linear-gradient(to right, #fff, rgba(126, 214, 255, 0.7), transparent);
-  filter: drop-shadow(0 0 3px rgba(91, 203, 255, 0.8));
+  filter: none;
   transform: rotate(-32deg);
   transform-origin: right center;
   animation: meteor-fall var(--meteor-speed) linear infinite;
   animation-delay: var(--meteor-delay);
-  will-change: transform, opacity;
+  will-change: auto;
 }
 
 .meteor::after {
@@ -657,41 +621,6 @@ a.contact-item:hover,
   --meteor-size: 105px;
   --meteor-speed: 7.2s;
   --meteor-delay: -5s;
-}
-
-.meteor-4 {
-  --meteor-top: 61%;
-  --meteor-size: 72px;
-  --meteor-speed: 9.4s;
-  --meteor-delay: -13s;
-}
-
-.meteor-5 {
-  --meteor-top: 75%;
-  --meteor-size: 92px;
-  --meteor-speed: 7.8s;
-  --meteor-delay: -7s;
-}
-
-.meteor-6 {
-  --meteor-top: 14%;
-  --meteor-size: 54px;
-  --meteor-speed: 10.5s;
-  --meteor-delay: -16s;
-}
-
-.meteor-7 {
-  --meteor-top: 52%;
-  --meteor-size: 78px;
-  --meteor-speed: 8.8s;
-  --meteor-delay: -3s;
-}
-
-.meteor-8 {
-  --meteor-top: 84%;
-  --meteor-size: 58px;
-  --meteor-speed: 11s;
-  --meteor-delay: -11s;
 }
 
 @keyframes stars-drift {
@@ -748,11 +677,8 @@ a.contact-item:hover,
   pointer-events: none;
   background: linear-gradient(135deg, #fff 0 42%, #77dcff 58%, #985cff 100%);
   clip-path: polygon(0 0, 86% 67%, 55% 69%, 72% 100%, 57% 100%, 40% 73%, 17% 94%);
-  box-shadow:
-    0 0 7px #fff,
-    0 0 15px #66d7ff,
-    0 0 27px rgba(123, 78, 255, 0.82);
-  filter: drop-shadow(0 0 4px #74dfff);
+  box-shadow: 0 0 10px rgba(102, 215, 255, 0.55);
+  filter: none;
   transform: translate3d(-100px, -100px, 0);
   transition: opacity 0.18s ease;
   will-change: transform;
@@ -775,10 +701,7 @@ a.contact-item:hover,
   pointer-events: none;
   border-radius: 50%;
   background: #fff;
-  box-shadow:
-    0 0 5px #fff,
-    0 0 9px #62d6ff,
-    0 0 14px rgba(178, 71, 255, 0.8);
+  box-shadow: 0 0 6px rgba(98, 214, 255, 0.8);
   transform: translate(-50%, -50%);
   animation: cursor-trail 0.72s ease-out forwards;
 }
@@ -1238,8 +1161,7 @@ a.contact-item:hover,
 
   .contact-item::before,
   .tool-item::before,
-  .glass-card::before,
-  .sparkles {
+  .glass-card::before {
     animation: none;
   }
 }

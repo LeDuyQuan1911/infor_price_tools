@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
@@ -21,23 +21,27 @@
       <span class="meteor meteor-1"></span>
       <span class="meteor meteor-2"></span>
       <span class="meteor meteor-3"></span>
-      <span class="meteor meteor-4"></span>
-      <span class="meteor meteor-5"></span>
-      <span class="meteor meteor-6"></span>
-      <span class="meteor meteor-7"></span>
-      <span class="meteor meteor-8"></span>
     </div>
     <div class="site-layout">
       <main class="page">
       <header class="hero">
-        <label class="avatar" for="avatar-input" title="Đổi ảnh đại diện">
-          <input type="file" id="avatar-input" accept="image/*" hidden />
+        <a
+          class="avatar"
+          href="https://www.facebook.com/le.duy.quan.385923/"
+          target="_blank"
+          rel="noopener"
+          title="Facebook cá nhân"
+          data-i18n-title="personalFacebook"
+          aria-label="Facebook cá nhân"
+          data-i18n-aria-label="personalFacebook"
+        >
           <img
             id="avatar-preview"
-            src="./assets/628385543_1713290756743696_3311742621745106624_n.jpg"
+            src="./assets/leduyquan.jpg"
             alt="Ảnh đại diện Duy Quan"
+            data-i18n-alt="avatarAlt"
           />
-        </label>
+        </a>
         <h1>Duy Quan Tools</h1>
         <p data-i18n="heroSubtitle">Cung cấp công cụ AI, tài khoản premium và hỗ trợ trực tiếp 24/7.</p>
       </header>
@@ -53,57 +57,51 @@
 
         <div class="contact-grid">
           <div class="contact-item">
-            <span class="sparkles" aria-hidden="true"></span>
             <span class="round-icon author"><i class="fas fa-user"></i></span>
-            <span class="item-copy"><small>TÁC GIẢ</small><strong>Lê Duy Quan</strong></span>
+            <span class="item-copy"><small data-i18n="authorLabel">TÁC GIẢ</small><strong>Lê Duy Quan</strong></span>
           </div>
 
           <a class="contact-item" href="https://www.facebook.com/le.duy.quan.385923/" target="_blank" rel="noopener">
-            <span class="sparkles" aria-hidden="true"></span>
             <span class="round-icon facebook"><i class="fab fa-facebook-f"></i></span>
-            <span class="item-copy"><small>FACEBOOK</small><strong>Facebook cá nhân</strong></span>
+            <span class="item-copy"><small>FACEBOOK</small><strong data-i18n="personalFacebook">Facebook cá nhân</strong></span>
             <i class="fas fa-arrow-up-right-from-square arrow"></i>
           </a>
 
           <a class="contact-item" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener">
-            <span class="sparkles" aria-hidden="true"></span>
             <span class="round-icon telegram"><i class="fab fa-telegram-plane"></i></span>
-            <span class="item-copy"><small>BOT TELE MUA HÀNG</small><strong>@DuyQuan_bot</strong></span>
+            <span class="item-copy"><small data-i18n="telegramBotLabel">BOT TELE MUA HÀNG</small><strong>@DuyQuan_bot</strong></span>
             <i class="fas fa-arrow-up-right-from-square arrow"></i>
           </a>
 
           <a class="contact-item" href="https://t.me/+lYKrisWTLk0zZGM1" target="_blank" rel="noopener">
-            <span class="sparkles" aria-hidden="true"></span>
             <span class="round-icon support"><i class="fas fa-users"></i></span>
-            <span class="item-copy"><small>GROUP TELE SUPPORT</small><strong>@callmebillle</strong></span>
+            <span class="item-copy"><small data-i18n="telegramSupportLabel">GROUP TELE SUPPORT</small><strong>@callmebillle</strong></span>
             <i class="fas fa-arrow-up-right-from-square arrow"></i>
           </a>
 
-          <button class="contact-item qr-trigger" type="button" data-qr="./assets/qr/zalo-personal.png" data-title="Zalo cá nhân" data-link="https://zalo.me/0906793975">
-            <span class="sparkles" aria-hidden="true"></span>
+          <button class="contact-item qr-trigger" type="button" data-qr="./assets/qr/zalo-personal.png" data-title="Zalo cá nhân" data-i18n-data-title="personalZalo" data-link="https://zalo.me/0906793975">
             <span class="round-icon zalo"><i class="fas fa-phone"></i></span>
-            <span class="item-copy"><small>ZALO CÁ NHÂN</small><strong>0906793975</strong></span>
+            <span class="item-copy"><small data-i18n="personalZaloUpper">ZALO CÁ NHÂN</small><strong>0906793975</strong></span>
             <span class="qr-label">QR</span>
           </button>
 
           <button class="contact-item qr-trigger" type="button" data-qr="./assets/qr/zalo-group.jpg" data-title="Group Zalo VEO3 / Gemini Ultra" data-link="https://zalo.me/g/mxegyi354">
-            <span class="sparkles" aria-hidden="true"></span>
             <span class="round-icon group">Z</span>
-            <span class="item-copy"><small>GROUP ZALO SUPPORT</small><strong>VEO3 / GEMINI ULTRA</strong></span>
+            <span class="item-copy"><small data-i18n="zaloSupportLabel">GROUP ZALO SUPPORT</small><strong>VEO3 / GEMINI ULTRA</strong></span>
             <span class="qr-label">QR</span>
           </button>
         </div>
 
         <div class="support-box">
           <div class="support-message">
-            <strong>HỖ TRỢ PHÁT TRIỂN</strong>
-            <p>Nếu sản phẩm hữu ích, sự hỗ trợ của bạn sẽ giúp duy trì và phát triển sản phẩm.</p>
+            <strong data-i18n="supportDevelopment">HỖ TRỢ PHÁT TRIỂN</strong>
+            <p data-i18n="supportMessage">Nếu sản phẩm hữu ích, sự hỗ trợ của bạn sẽ giúp duy trì và phát triển sản phẩm.</p>
           </div>
-          <button class="payment-box qr-trigger" type="button" data-qr="./assets/qr/mb-bank-qr.png" data-title="QR ngân hàng MB Bank">
-            <small>MB BANK</small><strong>0906793975</strong><span>Xem QR</span>
+          <button class="payment-box qr-trigger" type="button" data-qr="./assets/qr/mb-bank-qr.png" data-title="QR ngân hàng MB Bank" data-i18n-data-title="mbBankQr">
+            <small>MB BANK</small><strong>0906793975</strong><span data-i18n="viewQr">Xem QR</span>
           </button>
           <button class="payment-box copy-binance" type="button" data-copy="510117485">
-            <small>BINANCE ID</small><strong>510117485</strong><span>Sao chép ID</span>
+            <small>BINANCE ID</small><strong>510117485</strong><span data-i18n="copyId">Sao chép ID</span>
           </button>
         </div>
       </section>
@@ -111,61 +109,90 @@
       <section class="glass-card tools-card">
         <h2 data-i18n="myTools">Extensions &amp; công cụ của tôi</h2>
         <div class="tool-list">
-          <div class="tool-item" id="product-veo">
-            <span class="sparkles" aria-hidden="true"></span>
+          <a
+            class="tool-item"
+            id="product-tiktok"
+            href="https://chromewebstore.google.com/detail/tiktok-downloader-tools-a/oacmnbbidjggofgedgcagjnjihjinfol?authuser=0&hl=vi"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="tool-icon image-icon">
+              <img src="./assets/tiktok-tools.png" alt="TikTok Downloader Tools" />
+            </span>
+            <span class="tool-copy">
+              <strong>TikTok Downloader - Tools Automation on Tiktok.com</strong>
+              <small data-i18n="tiktokDesc">100% Free - TikTok automation: sync channels, bulk download videos, export CSV, analyze viral videos, hashtags, sounds & stats.</small>
+            </span>
+            <i class="fas fa-arrow-up-right-from-square arrow"></i>
+          </a>
+
+          <a
+            class="tool-item"
+            id="product-veo"
+            href="https://chromewebstore.google.com/detail/veo-automation-tool-on-go/jmobnhoghinjlmjogafjadohcmdebbej?authuser=0&hl=vi"
+            target="_blank"
+            rel="noopener"
+          >
             <span class="tool-icon image-icon">
               <img src="./assets/veo.webp" alt="Veo3" />
             </span>
             <span class="tool-copy">
-              <strong>Veo3 Video AI</strong>
-              <small>Công cụ sáng tạo video AI</small>
+              <strong>VEO Automation - Tool on Google Flow (VEO3 - GEMINI ULTRA)</strong>
+              <small data-i18n="veoDesc">100% Free! Auto videos & images on Google Flow (VEO3 ULTRA) via multithreading, auto-prompts, clone Vid/Audio & AI scripts</small>
             </span>
             <i class="fas fa-arrow-up-right-from-square arrow"></i>
-          </div>
+          </a>
 
-          <div class="tool-item" id="product-facebook">
-            <span class="sparkles" aria-hidden="true"></span>
+          <a
+            class="tool-item"
+            id="product-facebook"
+            href="https://chromewebstore.google.com/detail/facebook-tools-facebook-p/okjajaogjmnjdppjhajemaibelnjmpaj?authuser=0&hl=vi"
+            target="_blank"
+            rel="noopener"
+          >
             <span class="tool-icon image-icon">
               <img src="./assets/facebook-tools.png" alt="Facebook Tools" />
             </span>
             <span class="tool-copy">
-              <strong>Facebook Tools</strong>
-              <small>Công cụ quản lý Facebook</small>
+              <strong>FaceBook Tools - Facebook Page Management</strong>
+              <small data-i18n="facebookDesc">100% FREE - Automate multiple Facebook Pages: track followers, analyze/schedule content, scan RPM, bulk download videos and posts.</small>
             </span>
             <i class="fas fa-arrow-up-right-from-square arrow"></i>
-          </div>
+          </a>
 
-          <div class="tool-item" id="product-chatgpt">
-            <span class="sparkles" aria-hidden="true"></span>
+          <a
+            class="tool-item"
+            id="product-chatgpt"
+            href="https://chromewebstore.google.com/detail/chatgpt-automation-tool-f/djcaffohlelncffmmjljlcpeppddkgap?authuser=0&hl=vi"
+            target="_blank"
+            rel="noopener"
+          >
             <span class="tool-icon image-icon">
               <img src="./assets/chatgpt.png" alt="ChatGPT" />
             </span>
             <span class="tool-copy">
-              <strong>ChatGPT Plus</strong>
-              <small>Trợ lý AI thông minh</small>
+              <strong>ChatGPT Automation - TOOL FREE on chatgpt.com</strong>
+              <small data-i18n="chatgptDesc">100% FREE tool to automate image creation and script, run batch prompts, and clone video/audio on ChatGPT.</small>
             </span>
             <i class="fas fa-arrow-up-right-from-square arrow"></i>
-          </div>
+          </a>
 
-          <div class="tool-item" id="product-grok">
-            <span class="sparkles" aria-hidden="true"></span>
-            <span class="tool-icon grok"><i class="fas fa-newspaper"></i></span>
+          <a
+            class="tool-item"
+            id="product-telegram-bot"
+            href="https://t.me/DuyQuan_bot"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="tool-icon image-icon">
+              <img src="./assets/duy-quan-avatar.jpg" alt="DuyQuan Bot" />
+            </span>
             <span class="tool-copy">
-              <strong>Grok AI</strong>
-              <small>AI cập nhật thông tin nhanh chóng</small>
+              <strong>@DuyQuan_bot</strong>
+              <small data-i18n="telegramBotDesc">Có thể order tạo 1 con bot tương tự để bán hàng hoặc mua source code, giá cả thương lượng.</small>
             </span>
             <i class="fas fa-arrow-up-right-from-square arrow"></i>
-          </div>
-
-          <div class="tool-item" id="product-kling">
-            <span class="sparkles" aria-hidden="true"></span>
-            <span class="tool-icon kling"><i class="fas fa-play"></i></span>
-            <span class="tool-copy">
-              <strong>Kling AI Video</strong>
-              <small>Công cụ sáng tạo video AI</small>
-            </span>
-            <i class="fas fa-arrow-up-right-from-square arrow"></i>
-          </div>
+          </a>
         </div>
       </section>
       </main>
@@ -177,7 +204,7 @@
           <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/antigravity.png" alt="" />Antigravity</a>
           <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/canva.png" alt="" />Canva</a>
           <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/capcut.png" alt="" />CapCut</a>
-          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/chatgpt.png" alt="" />ChatGPT</a>
+          <a class="product-chip" href="https://chromewebstore.google.com/detail/chatgpt-automation-tool-f/djcaffohlelncffmmjljlcpeppddkgap?authuser=0&hl=vi" target="_blank" rel="noopener"><img src="./assets/product-icons/chatgpt.png" alt="" />ChatGPT</a>
           <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/claude.svg" alt="" />Claude</a>
           <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/cursor.png" alt="" />Cursor</a>
           <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/express.png" alt="" />Express</a>
@@ -193,77 +220,57 @@
           <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/suno.png" alt="" />Suno</a>
           <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/surfshark.svg" alt="" />SurfShark</a>
           <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/telegram.svg" alt="" />Telegram</a>
-          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/tiktok.svg" alt="" />TikTok</a>
+          <a class="product-chip" href="https://chromewebstore.google.com/detail/tiktok-downloader-tools-a/oacmnbbidjggofgedgcagjnjihjinfol?authuser=0&hl=vi" target="_blank" rel="noopener"><img src="./assets/product-icons/tiktok.svg" alt="" />TikTok</a>
           <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><img src="./assets/product-icons/youtube.svg" alt="" />YouTube</a>
-          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><i class="fas fa-ellipsis"></i>Khác</a>
+          <a class="product-chip" href="https://t.me/DuyQuan_bot" target="_blank" rel="noopener"><i class="fas fa-ellipsis"></i><span data-i18n="otherProduct">Khác</span></a>
         </div>
       </nav>
     </div>
 
     <div class="contact-fab">
       <div class="contact-fab-menu" id="contact-fab-menu">
-        <a href="https://t.me/callmebillle" target="_blank" rel="noopener" aria-label="Telegram cá nhân" title="Telegram cá nhân">
+        <a href="https://t.me/callmebillle" target="_blank" rel="noopener" aria-label="Telegram cá nhân" title="Telegram cá nhân" data-i18n-aria-label="personalTelegram" data-i18n-title="personalTelegram">
           <i class="fab fa-telegram-plane"></i>
         </a>
-        <a href="https://zalo.me/0906793975" target="_blank" rel="noopener" aria-label="Zalo cá nhân" title="Zalo cá nhân">
+        <a href="https://zalo.me/0906793975" target="_blank" rel="noopener" aria-label="Zalo cá nhân" title="Zalo cá nhân" data-i18n-aria-label="personalZalo" data-i18n-title="personalZalo">
           <span>Z</span>
         </a>
-        <a href="https://www.facebook.com/le.duy.quan.385923/" target="_blank" rel="noopener" aria-label="Facebook cá nhân" title="Facebook cá nhân">
+        <a href="https://www.facebook.com/le.duy.quan.385923/" target="_blank" rel="noopener" aria-label="Facebook cá nhân" title="Facebook cá nhân" data-i18n-aria-label="personalFacebook" data-i18n-title="personalFacebook">
           <i class="fab fa-facebook-f"></i>
         </a>
       </div>
-      <button class="info-button" id="contact-fab-toggle" type="button" aria-label="Mở liên hệ" aria-expanded="false">
+      <button class="info-button" id="contact-fab-toggle" type="button" aria-label="Mở liên hệ" aria-expanded="false" data-i18n-aria-label="openContact">
         <i class="fas fa-message"></i>
       </button>
     </div>
 
     <div class="language-dropdown" id="language-dropdown">
-      <button class="language-button" id="language-toggle" type="button" aria-label="Đổi ngôn ngữ" aria-expanded="false">
+      <button class="language-button" id="language-toggle" type="button" aria-label="Đổi ngôn ngữ" aria-expanded="false" data-i18n-aria-label="changeLanguage">
         EN <i class="fas fa-chevron-down"></i>
       </button>
-      <div class="language-menu" role="menu" aria-label="Chọn ngôn ngữ">
-        <button type="button" data-language="vi" role="menuitem">Tiếng Việt</button>
-        <button type="button" data-language="en" role="menuitem">English</button>
+      <div class="language-menu" role="menu" aria-label="Chọn ngôn ngữ" data-i18n-aria-label="chooseLanguage">
+        <button type="button" data-language="vi" role="menuitem" data-i18n="vietnamese">Tiếng Việt</button>
+        <button type="button" data-language="en" role="menuitem" data-i18n="english">English</button>
       </div>
     </div>
 
     <div class="qr-modal" id="qr-modal" hidden>
       <div class="qr-modal-backdrop" data-close-modal></div>
       <section class="qr-dialog" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title">
-        <button class="qr-close" type="button" data-close-modal aria-label="Đóng">
+        <button class="qr-close" type="button" data-close-modal aria-label="Đóng" data-i18n-aria-label="close">
           <i class="fas fa-xmark"></i>
         </button>
-        <h2 id="qr-modal-title">Mã QR</h2>
+        <h2 id="qr-modal-title" data-i18n="qrCode">Mã QR</h2>
         <div class="qr-image-wrap">
           <img id="qr-modal-image" src="" alt="" />
         </div>
         <a id="qr-modal-link" href="#" target="_blank" rel="noopener">
-          Mở liên kết <i class="fas fa-arrow-up-right-from-square"></i>
+          <span data-i18n="openLink">Mở liên kết</span> <i class="fas fa-arrow-up-right-from-square"></i>
         </a>
       </section>
     </div>
 
     <script>
-      const avatarInput = document.getElementById("avatar-input");
-      const avatarPreview = document.getElementById("avatar-preview");
-      const storageKey = "profileAvatar";
-      const savedAvatar = localStorage.getItem(storageKey);
-
-      if (savedAvatar) avatarPreview.src = savedAvatar;
-
-      avatarInput.addEventListener("change", (event) => {
-        const file = event.target.files && event.target.files[0];
-        if (!file) return;
-
-        const reader = new FileReader();
-        reader.addEventListener("load", () => {
-          if (typeof reader.result !== "string") return;
-          avatarPreview.src = reader.result;
-          localStorage.setItem(storageKey, reader.result);
-        });
-        reader.readAsDataURL(file);
-      });
-
       const qrModal = document.getElementById("qr-modal");
       const qrModalTitle = document.getElementById("qr-modal-title");
       const qrModalImage = document.getElementById("qr-modal-image");
@@ -276,7 +283,7 @@
 
       document.querySelectorAll(".qr-trigger").forEach((trigger) => {
         trigger.addEventListener("click", () => {
-          const title = trigger.dataset.title || "Mã QR";
+          const title = trigger.dataset.title || translations[currentLanguage].qrCode;
           const link = trigger.dataset.link || "";
           qrModalTitle.textContent = title;
           qrModalImage.src = trigger.dataset.qr || "";
@@ -326,12 +333,12 @@
         const label = button.querySelector("span");
         const copied = await copyText(button.dataset.copy);
         if (copied) {
-          label.textContent = "Đã sao chép";
+          label.textContent = translations[currentLanguage].copied;
         } else {
           label.textContent = `ID: ${button.dataset.copy}`;
         }
         window.setTimeout(() => {
-          label.textContent = "Sao chép ID";
+          label.textContent = translations[currentLanguage].copyId;
         }, 1600);
       });
 
@@ -352,18 +359,78 @@
 
       const translations = {
         vi: {
+          changeAvatarTitle: "Đổi ảnh đại diện",
+          avatarAlt: "Ảnh đại diện Duy Quan",
           heroSubtitle: "Cung cấp công cụ AI, tài khoản premium và hỗ trợ trực tiếp 24/7.",
           personalInfo: "Thông tin cá nhân",
           contactSupport: "Liên hệ và hỗ trợ",
+          authorLabel: "TÁC GIẢ",
+          personalFacebook: "Facebook cá nhân",
+          personalTelegram: "Telegram cá nhân",
+          personalZalo: "Zalo cá nhân",
+          personalZaloUpper: "ZALO CÁ NHÂN",
+          telegramBotLabel: "BOT TELE MUA HÀNG",
+          telegramSupportLabel: "GROUP TELE SUPPORT",
+          zaloSupportLabel: "GROUP ZALO SUPPORT",
+          supportDevelopment: "HỖ TRỢ PHÁT TRIỂN",
+          supportMessage: "Nếu sản phẩm hữu ích, sự hỗ trợ của bạn sẽ giúp duy trì và phát triển sản phẩm.",
+          mbBankQr: "QR ngân hàng MB Bank",
+          viewQr: "Xem QR",
+          copyId: "Sao chép ID",
+          copied: "Đã sao chép",
           myTools: "Extensions & công cụ của tôi",
+          tiktokDesc: "100% miễn phí - Tự động hóa TikTok: đồng bộ kênh, tải hàng loạt video, xuất CSV, phân tích video viral, hashtag, âm thanh và số liệu.",
+          veoDesc: "100% miễn phí! Tự động tạo video & hình ảnh trên Google Flow (VEO3 ULTRA) bằng đa luồng, prompt tự động, clone video/audio và kịch bản AI.",
+          facebookDesc: "100% miễn phí - Tự động hóa nhiều Page Facebook: theo dõi follower, phân tích/lên lịch nội dung, quét RPM, tải hàng loạt video và bài viết.",
+          chatgptDesc: "Công cụ 100% miễn phí để tự động tạo hình ảnh và kịch bản, chạy prompt hàng loạt, clone video/audio trên ChatGPT.",
+          telegramBotDesc: "Có thể order tạo 1 con bot tương tự để bán hàng hoặc mua source code, giá cả thương lượng.",
           productsTitle: "SẢN PHẨM ĐANG BÁN",
+          otherProduct: "Khác",
+          openContact: "Mở liên hệ",
+          changeLanguage: "Đổi ngôn ngữ",
+          chooseLanguage: "Chọn ngôn ngữ",
+          vietnamese: "Tiếng Việt",
+          english: "English",
+          close: "Đóng",
+          qrCode: "Mã QR",
+          openLink: "Mở liên kết",
         },
         en: {
+          changeAvatarTitle: "Change avatar",
+          avatarAlt: "Duy Quan avatar",
           heroSubtitle: "AI tools, premium accounts and direct support available 24/7.",
           personalInfo: "Personal information",
           contactSupport: "Contact and support",
+          authorLabel: "AUTHOR",
+          personalFacebook: "Personal Facebook",
+          personalTelegram: "Personal Telegram",
+          personalZalo: "Personal Zalo",
+          personalZaloUpper: "PERSONAL ZALO",
+          telegramBotLabel: "SHOPPING TELEGRAM BOT",
+          telegramSupportLabel: "TELEGRAM SUPPORT GROUP",
+          zaloSupportLabel: "ZALO SUPPORT GROUP",
+          supportDevelopment: "SUPPORT DEVELOPMENT",
+          supportMessage: "If the product is useful, your support helps maintain and improve it.",
+          mbBankQr: "MB Bank QR code",
+          viewQr: "View QR",
+          copyId: "Copy ID",
+          copied: "Copied",
           myTools: "My extensions & tools",
+          tiktokDesc: "100% Free - TikTok automation: sync channels, bulk download videos, export CSV, analyze viral videos, hashtags, sounds & stats.",
+          veoDesc: "100% Free! Auto videos & images on Google Flow (VEO3 ULTRA) via multithreading, auto-prompts, clone Vid/Audio & AI scripts.",
+          facebookDesc: "100% FREE - Automate multiple Facebook Pages: track followers, analyze/schedule content, scan RPM, bulk download videos and posts.",
+          chatgptDesc: "100% FREE tool to automate image creation and script, run batch prompts, and clone video/audio on ChatGPT.",
+          telegramBotDesc: "You can order a similar sales bot or buy the source code. Pricing is negotiable.",
           productsTitle: "PRODUCTS FOR SALE",
+          otherProduct: "Other",
+          openContact: "Open contact",
+          changeLanguage: "Change language",
+          chooseLanguage: "Choose language",
+          vietnamese: "Vietnamese",
+          english: "English",
+          close: "Close",
+          qrCode: "QR code",
+          openLink: "Open link",
         },
       };
 
@@ -376,6 +443,22 @@
         document.querySelectorAll("[data-i18n]").forEach((element) => {
           const text = translations[language][element.dataset.i18n];
           if (text) element.textContent = text;
+        });
+        document.querySelectorAll("[data-i18n-title]").forEach((element) => {
+          const text = translations[language][element.dataset.i18nTitle];
+          if (text) element.title = text;
+        });
+        document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
+          const text = translations[language][element.dataset.i18nAlt];
+          if (text) element.alt = text;
+        });
+        document.querySelectorAll("[data-i18n-aria-label]").forEach((element) => {
+          const text = translations[language][element.dataset.i18nAriaLabel];
+          if (text) element.setAttribute("aria-label", text);
+        });
+        document.querySelectorAll("[data-i18n-data-title]").forEach((element) => {
+          const text = translations[language][element.dataset.i18nDataTitle];
+          if (text) element.dataset.title = text;
         });
         languageToggle.innerHTML = `${language === "vi" ? "VI" : "EN"} <i class="fas fa-chevron-down"></i>`;
         document.querySelectorAll("[data-language]").forEach((button) => {
@@ -414,9 +497,7 @@
 
       applyLanguage(currentLanguage);
 
-      const canUsePointerEffects = window.matchMedia(
-        "(pointer: fine) and (prefers-reduced-motion: no-preference)",
-      ).matches;
+      const canUsePointerEffects = false;
 
       if (canUsePointerEffects) {
         const cursorGlow = document.createElement("div");
